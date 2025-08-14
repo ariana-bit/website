@@ -1,0 +1,176 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REGISTRATION FORM</title>
+<style>
+    body {
+        background: url(bk.jpg) no-repeat center center fixed; 
+        background-size: cover;
+        font-family: Arial, sans-serif;
+        color: gold;
+        text-transform: uppercase;
+    }
+    .form-container {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 20px;
+        width: 650px;
+        margin: 50px auto;
+        border-radius: 10px;
+        border: 2px solid rgba(255, 215, 0, 0.5); 
+        box-shadow: 0 0 20px gold; 
+    }
+    label {
+        font-weight: bold;
+    }
+    input[type="text"], input[type="date"] {
+        padding: 5px;
+        border: 1px solid gold;
+        border-radius: 5px;
+        width: 100%;
+        box-sizing: border-box;
+        text-transform: small;
+    }
+    .row {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .radio-inline {
+        display: flex;
+        gap: 15px;
+        margin-top: 5px;
+    }
+    .checkbox-group label {
+        display: block;
+        margin-bottom: 5px;
+    }
+    .school-section {
+        margin-top: 10px;
+    }
+    .school-row {
+        display: grid;
+        grid-template-columns: 60px 1fr 160px;
+        align-items: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .buttons {
+        margin-top: 20px;
+        text-align: center;
+    }
+    .btn-link {
+        padding: 10px 20px;
+        background: khaki;
+        color: black;
+        font-weight: bold;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 0 10px gold; 
+        transition: 0.3s;
+    }
+    .btn-link:hover {
+        background: darkgoldenrod;
+        box-shadow: 0 0 15px darkgoldenrod;
+    }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2 style="text-align:center;">REGISTRATION FORM</h2>
+
+    <form action="index.htm" method="get" onsubmit="return document.querySelectorAll('input[name=skills]:checked').length > 0">
+        <div class="row">
+            <div style="flex:2;">
+                <label>LAST NAME:</label>
+                <input type="text" required>
+            </div>
+            <div style="flex:2;">
+                <label>FIRST NAME:</label>
+                <input type="text" required>
+            </div>
+            <div style="flex:1;">
+                <label>M.I:</label>
+                <input type="text" required>
+            </div>
+        </div>
+        <br>
+        <label>ADDRESS:</label>
+        <input type="text" required>
+        <br>
+        <div class="row">
+            <div style="flex:1;">
+                <label>BIRTH DATE:</label>
+                <input type="date" required>
+            </div>
+            <div style="flex:1;">
+                <label>BIRTH PLACE:</label>
+                <input type="text" required>
+            </div>
+        </div>
+        <br>
+        <label>CIVIL STATUS:</label>
+        <div class="radio-inline">
+            <label><input type="radio" name="status" required> SINGLE</label>
+            <label><input type="radio" name="status"> MARRIED</label>
+            <label><input type="radio" name="status"> WIDOWED</label>
+            <label><input type="radio" name="status"> DIVORCED</label>
+            <label><input type="radio" name="status"> SEPARATED</label>
+        </div>
+        <br>
+        <label>GENDER:</label>
+        <div class="radio-inline">
+            <label><input type="radio" name="gender" required> MALE</label>
+            <label><input type="radio" name="gender"> FEMALE</label>
+        </div>
+        <br>
+        <label>SKILLS:</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="skills"> TEAMWORK AND COMMUNICATION</label>
+            <label><input type="checkbox" name="skills"> FAST REACTION TIME</label>
+            <label><input type="checkbox" name="skills"> STRATEGIC THINKING</label>
+            <label><input type="checkbox" name="skills"> GAME KNOWLEDGE</label>
+            <label><input type="checkbox" name="skills"> LEADERSHIP</label>
+            <label><input type="checkbox" name="skills"> ADAPTABILITY</label>
+        </div>
+        <br>
+        <div class="school-section">
+            <label>SCHOOL:</label>
+            <div class="school-row">
+                <div>ELEM:</div>
+                <div><input type="text" required></div>
+                <div>
+                    <label>YEAR GRADUATED:</label>
+                    <input type="text" required>
+                </div>
+            </div>
+            <div class="school-row">
+                <div>JHS:</div>
+                <div><input type="text" required></div>
+                <div>
+                    <label>YEAR GRADUATED:</label>
+                    <input type="text" required>
+                </div>
+            </div>
+            <div class="school-row">
+                <div>SHS:</div>
+                <div><input type="text" required></div>
+                <div>
+                    <label>YEAR GRADUATED:</label>
+                    <input type="text" required>
+                </div>
+            </div>
+        </div>
+        <div class="buttons">
+            <button type="submit" class="btn-link">SUBMIT</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
+
+

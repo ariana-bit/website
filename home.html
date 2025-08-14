@@ -1,0 +1,203 @@
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Gaming Club</title>  
+<style>  
+    body {  
+        font-family: Arial, sans-serif;  
+        margin: 0;  
+        padding: 0;  
+        background: url('bk.jpg') no-repeat center center fixed;  
+        background-size: cover;  
+        color: white;  
+    }  nav {  
+    display: flex;  
+    justify-content: space-between;  
+    align-items: center;  
+    background-color: rgba(17, 17, 17, 0.9);  
+    padding: 10px 20px;  
+}  
+
+.nav-links {  
+    display: flex;  
+    gap: 20px;  
+}  
+
+.nav-links a {  
+    color: grey;  
+    text-decoration: none;  
+    font-weight: bold;  
+}  
+
+.nav-links a:hover {  
+    color: #ff4747;  
+}  
+
+.auth-buttons {  
+    display: flex;  
+    gap: 10px;  
+}  
+
+.auth-buttons button {  
+    background-color: #ff4747;  
+    border: none;  
+    padding: 8px 15px;  
+    color: grey;  
+    border-radius: 5px;  
+    cursor: pointer;  
+    font-weight: bold;  
+}  
+
+.auth-buttons button:hover {  
+    background-color: #ff6666;  
+}  
+
+  
+.hero {  
+    height: 80px;  
+    display: flex;  
+    align-items: center;  
+}  
+
+.hero marquee {  
+    font-size: 2em;  
+    font-weight: bold;  
+    color: #ff4747;  
+    background-color: rgba(0, 0, 0, 0.6);  
+    padding: 10px 0;  
+    width: 100%;  
+}  
+
+ 
+.home {  
+    text-align: center;  
+    padding: 40px 20px;  
+    background-color: rgba(0, 0, 0, 0.5);  
+    border-radius: 10px;  
+    margin: 20px;  
+}  
+
+.home img {  
+    max-width: 80%;  
+    border-radius: 10px;  
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);  
+}  
+
+.description {  
+    max-width: 800px;  
+    margin: 20px auto;  
+    font-size: 1.1em;  
+    line-height: 1.6;  
+    color: #ccc;  
+}  
+
+.video-section {  
+    margin-top: 30px;  
+}  
+
+  
+.modal {  
+    display: none;  
+    position: fixed;  
+    z-index: 1;  
+    left: 0;  
+    top: 0;  
+    width: 100%;  
+    height: 100%;  
+    background-color: rgba(0, 0, 0, 0.4);  
+    padding-top: 60px;  
+}  
+
+.modal-content {  
+    background-color: #333;  
+    margin: 5% auto;  
+    padding: 20px;  
+    border: 1px solid #888;  
+    width: 300px;  
+    color: grey;  
+    border-radius: 10px;  
+}  
+
+.modal-content h2 {  
+    text-align: center;  
+}  
+
+.modal-content label {  
+    display: block;  
+    margin: 10px 0;  
+}  
+
+.modal-content input   
+    width: 100%;  
+    padding: 10px;  
+    margin: 10px 0;  
+    border-radius: 5px;  
+    border: none;  
+}  
+
+.modal-content button {  
+    width: 100%;  
+    padding: 10px;  
+    background-color: #ff4747;  
+    color: grey;  
+    border: none;  
+    border-radius: 5px;  
+    cursor: pointer;  
+}  
+
+.modal-content button:hover {  
+    background-color: #ff6666;  
+}  
+
+  
+.close {  
+    color: #aaa;  
+    float: right;  
+    font-size: 28px;  
+    font-weight: bold;  
+}  
+
+.close:hover,  
+.close:focus {  
+    color: grey;  
+    text-decoration: none;  
+    cursor: pointer;  
+}
+
+</style>  
+</head>  
+<body>  
+<section class="hero">  
+    <marquee behavior="scroll" direction="down" scrollamount="3">  
+        <i><center>GAME VAULT CLUB</center></i>  </marquee>  
+</section>  <nav>  
+    <div class="nav-links">  
+       <center><h4 style="color:red;">&nbsp &nbsp &nbsp &nbsp<a href="home.html">&nbsp &nbsp &nbsp &nbsp HOME</a>&nbsp &nbsp &nbsp &nbsp<a href="forum.html">COMMUNITY FORUM</a>&nbsp &nbsp &nbsp <a href="vids.html">BLOG</a></h4></center>
+        </div>
+   </nav>  <section class="home">  
+    <img src="pic.jpg" width="80%" alt="Gaming Image">  
+    <h1 class="description" style="color:khaki;">  
+        <p><i>  
+    GAME VAULT CLUB IS YOUR ULTIMATE HUB FOR GAMERS OF ALL GENRES.
+OUR OBJECTIVE IS TO CREATE A UNITED GAMING COMMUNITY WHERE PLAYERS CAN
+CONNECT, LEARN, AND GROW TOGETHER. WHETHER YOU'RE INTO FPS, RPG, BATTLE
+ROYALE, OR STRATEGY GAMES, OUR PURPOSE IS TO PROVIDE A SPACE FOR SHARING
+STRATEGIES, COMPETING IN TOURNAMENTS, AND EXPLORING NEW GAME RELEASES.
+JOIN US, LEVEL UP YOUR SKILLS, AND BE PART OF A TEAM THAT TURNS PASSION
+INTO PROGRESS.
+
+
+</p></i>  </h1>  
+
+  
+<div class="video-section">  
+    <video width="50%" length="30%" controls>  
+        <source src="hm.mp4" type="video/mp4">  
+          
+    </video>  
+</div>
+
+</section>    </body>  
+</html>  
+

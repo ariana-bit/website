@@ -1,0 +1,107 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Vault Blog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: url('bk.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.6);
+            z-index: -1;
+        }
+        
+        nav {
+            background-color: rgba(34, 34, 34, 0.9);
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: grey;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff4444;
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(17, 17, 17, 0.8);
+        }
+        h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: #ff4444;
+        }
+        p {
+            font-size: 0.9rem;
+        }
+        
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .video-card {
+            background-color: rgba(34, 34, 34, 0.85);
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>GAME VAULT BLOG</h1>
+        <p><h4 style="color:orange;">LATEST GAMING NEWS, TUTORIALS & PLAYTHROUGHS</h4></p>
+    </header>
+    <nav>
+        <center>
+            <h4 style="color:red;">
+                <a href="home.html">HOME</a> &nbsp;&nbsp;&nbsp;
+                <a href="forum.html">COMMUNITY FORUM</a> &nbsp;&nbsp;&nbsp;
+                <a href="blog.html">BLOG</a>
+            </h4>
+        </center>
+    </nav>
+   
+    <div class="video-grid">
+        <div class="video-card">
+            <iframe src="https://www.youtube.com/embed/JhAJKeJtZek" allowfullscreen></iframe>
+            <h4 style="color:white;">BEGINNER'S GUIDE TO FPS GAMES</h4>
+            <h4 style="color:darkkhaki;">GEAR UP, ROOKIE! MASTER THE BASICS, SHARPEN YOUR AIM, AND GET READY TO RACK UP THOSE WINS IN FPS GAMES.</h4>
+        </div>
+        
+        <div class="video-card">
+            <iframe src="https://www.youtube.com/embed/vGRiUQbI-QM" allowfullscreen></iframe>
+            <h4 style="color:white;">CONQUEST GAMEPLAY HIGHLIGHTS</h4>
+            <h4 style="color:darkkhaki;">NON-STOP ACTION! RELIVE THE MOST INSANE KILLS, GAME-CHANGING PLAYS, AND ULTIMATE VICTORIES FROM OUR CONQUEST MATCHES.</h4>
+        </div>
+    </div>
+
+</body>
+</html>
+
